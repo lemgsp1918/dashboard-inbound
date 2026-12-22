@@ -1,2 +1,50 @@
 # dashboard-inbound
-Painel de acompanhamento das sprints.
+
+Painel de acompanhamento das sprints: https://lemgsp1918.github.io/dashboard-inbound/
+
+```
+Azure DevOps → rotina do Claude → dados.json (este repositório) → dashboard
+```
+
+| Arquivo | Função |
+|---|---|
+| `index.html` | A dashboard. Lê `dados.json` ao abrir e nos botões "Atualizar". |
+| `dados.json` | Dados atuais, histórico e data da última atualização. Gerado; não edite à mão. |
+| `tools/gerar_dados.py` | Calcula os indicadores e grava `dados.json`. Só usa a biblioteca padrão do Python 3.9+. |
+
+## Atualizar os dados
+
+A rotina lê o Azure DevOps, monta um `entrada.json` fora do repositório e gera o `dados.json`. A parte que roda aqui é:
+
+```
+git pull --ff-only
+python tools/gerar_dados.py CAMINHO/entrada.json
+git add dados.json
+git commit -m "Dados da sprint"
+git push
+```
+
+O formato do `entrada.json` está no início de `tools/gerar_dados.py`. Se alguma validação falhar, nada é gravado.
+O GitHub Pages leva cerca de um minuto para publicar.
+
+## Valores informados por pessoas
+
+Não há regra que os calcule a partir do Azure DevOps. Informe o valor à rotina, que o grava pela chave `manuais`:
+Cycle Time, Lead Time, Indicadores de Produto, progresso das features (a concluída fica com 100), Alertas_Status, Config
+(limites e feriados) e Horas Planejadas (sem valor informado, uma sprint nova começa com a soma das estimativas).
+
+```json
+"manuais": { "CycleTime": { "Dez": [18] }, "Sprint": { "Horas Planejadas": [57] } }
+```
+
+## Regras
+
+- Os cartões contam Task, Bug e Bug API. "Disponível em Homologação" conta como em andamento, pois o item ainda está aberto.
+- O escopo (itens e concluídos) conta Product Backlog Item.
+- Capacidade vem do Azure DevOps: horas por dia divididas pela jornada da seção Config.
+- Features em estado "Removed" ficam em `dados.json`, mas não aparecem na tabela.
+- O histórico (Snapshots, Velocity, Cycle Time, Lead Time) vem do `dados.json` anterior. Não apague o arquivo.
+- Dia útil sem execução fica sem ponto no burndown: a medição de um dia passado não é recriada.
+- A medição de 21/12/2026 foi gerada a partir da leitura guardada da rotina diária de sprint.
+- O repositório é público. O gerador remove e-mails e recusa gravar se sobrar algum; termos a esconder vão em `ocultar`.
+- Para testar no computador: `python -m http.server` e abra `http://localhost:8000`.
