@@ -1,8 +1,8 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T19:37:00-03:00",
+  "atualizado_em": "2026-12-23T12:06:43-03:00",
   "origem": "Azure DevOps (4TAX-Inbound)",
-  "nao_atualizados": [],
+  "nao_atualizados": ["Capacidade"],
   "estados_sem_grupo": [],
   "impedidos_desde": {},
   "abas": {
@@ -12,7 +12,7 @@
       ["Link Azure DevOps", "https://dev.azure.com/4TAX-Inbound/4TAX-INBOUND-SAP%20B1%20E%20CLOUD%20-%20PRODUTO/_sprints/taskboard/4TAX-INBOUND-SAP%20B1%20E%20CLOUD%20-%20PRODUTO%20Team/4TAX-INBOUND-SAP%20B1%20E%20CLOUD%20-%20PRODUTO/VIC.26.12.2", "URL do board da sprint"],
       ["Data Início", "2026-12-21", "AAAA-MM-DD"],
       ["Data Fim", "2026-12-31", "AAAA-MM-DD"],
-      ["Dia Atual", 2, "Dia corrido dentro da sprint"],
+      ["Dia Atual", 3, "Dia corrido dentro da sprint"],
       ["Total de Dias", 8, "Duração total da sprint em dias úteis/corridos"],
       ["Impedimentos (qtd.)", 0, "Total de impedimentos ativos"],
       ["A Fazer (qtd.)", 5, "Itens no status To Do"],
@@ -20,7 +20,7 @@
       ["Concluído (qtd.)", 0, "Itens finalizados na sprint"],
       ["Horas Trabalhadas", 25, "Horas apontadas até o momento"],
       ["Horas Planejadas", 57, "Capacidade planejada da sprint"],
-      ["% Tempo Decorrido", "25,0%", "Calculado automaticamente"],
+      ["% Tempo Decorrido", "37,5%", "Calculado automaticamente"],
       ["Total de Itens", 9, "Soma automática"],
       ["% A Fazer", "55,6%", "Calculado automaticamente"],
       ["% Em Andamento", "44,4%", "Calculado automaticamente"],
@@ -34,7 +34,7 @@
       ["Dia", "Esforço Ideal (horas)", "Esforço Real (horas)", "Desvio (Real - Ideal)"],
       ["D1", 57, 57, 0],
       ["D2", 48.9, 32, -16.9],
-      ["D3", 40.7, "", ""],
+      ["D3", 40.7, 32, -8.7],
       ["D4", 32.6, "", ""],
       ["D5", 24.4, "", ""],
       ["D6", 16.3, "", ""],
@@ -186,7 +186,8 @@
       ["2026-12-16", "VIC.26.12.1", 102, 90, 12, 2, 0],
       ["2026-12-17", "VIC.26.12.1", 102, 96, 6, 2, 0],
       ["2026-12-21", "VIC.26.12.2", 57, 0, 57, 3, 0],
-      ["2026-12-22", "VIC.26.12.2", 57, 25, 32, 3, 0]
+      ["2026-12-22", "VIC.26.12.2", 57, 25, 32, 3, 0],
+      ["2026-12-23", "VIC.26.12.2", 57, 25, 32, 3, 0]
     ],
     "Config": [
       ["Parâmetro", "Valor", "Observação"],
