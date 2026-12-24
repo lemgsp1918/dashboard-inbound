@@ -1,10 +1,11 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T12:06:43-03:00",
+  "atualizado_em": "2026-12-24T09:13:14-03:00",
   "origem": "Azure DevOps (4TAX-Inbound)",
-  "nao_atualizados": ["Capacidade"],
+  "nao_atualizados": [],
   "estados_sem_grupo": [],
   "impedidos_desde": {},
+  "folgas_time": [],
   "abas": {
     "Sprint": [
       ["Campo", "Valor", "Observação"],
@@ -12,20 +13,20 @@
       ["Link Azure DevOps", "https://dev.azure.com/4TAX-Inbound/4TAX-INBOUND-SAP%20B1%20E%20CLOUD%20-%20PRODUTO/_sprints/taskboard/4TAX-INBOUND-SAP%20B1%20E%20CLOUD%20-%20PRODUTO%20Team/4TAX-INBOUND-SAP%20B1%20E%20CLOUD%20-%20PRODUTO/VIC.26.12.2", "URL do board da sprint"],
       ["Data Início", "2026-12-21", "AAAA-MM-DD"],
       ["Data Fim", "2026-12-31", "AAAA-MM-DD"],
-      ["Dia Atual", 3, "Dia corrido dentro da sprint"],
+      ["Dia Atual", 4, "Dia corrido dentro da sprint"],
       ["Total de Dias", 8, "Duração total da sprint em dias úteis/corridos"],
       ["Impedimentos (qtd.)", 0, "Total de impedimentos ativos"],
-      ["A Fazer (qtd.)", 5, "Itens no status To Do"],
-      ["Em Andamento (qtd.)", 4, "Itens em progresso"],
-      ["Concluído (qtd.)", 0, "Itens finalizados na sprint"],
-      ["Horas Trabalhadas", 25, "Horas apontadas até o momento"],
+      ["A Fazer (qtd.)", 4, "Itens no status To Do"],
+      ["Em Andamento (qtd.)", 2, "Itens em progresso"],
+      ["Concluído (qtd.)", 5, "Itens finalizados na sprint"],
+      ["Horas Trabalhadas", 31, "Horas apontadas até o momento"],
       ["Horas Planejadas", 57, "Capacidade planejada da sprint"],
-      ["% Tempo Decorrido", "37,5%", "Calculado automaticamente"],
-      ["Total de Itens", 9, "Soma automática"],
-      ["% A Fazer", "55,6%", "Calculado automaticamente"],
-      ["% Em Andamento", "44,4%", "Calculado automaticamente"],
-      ["% Concluído", "0,0%", "Calculado automaticamente"],
-      ["% Horas Utilizadas", "43,9%", "Calculado automaticamente"]
+      ["% Tempo Decorrido", "50,0%", "Calculado automaticamente"],
+      ["Total de Itens", 11, "Soma automática"],
+      ["% A Fazer", "36,4%", "Calculado automaticamente"],
+      ["% Em Andamento", "18,2%", "Calculado automaticamente"],
+      ["% Concluído", "45,5%", "Calculado automaticamente"],
+      ["% Horas Utilizadas", "54,4%", "Calculado automaticamente"]
     ],
     "Impedimentos": [
       ["Nome do Impedimento", "Item / Contexto Relacionado", "Dias Bloqueado"]
@@ -35,7 +36,7 @@
       ["D1", 57, 57, 0],
       ["D2", 48.9, 32, -16.9],
       ["D3", 40.7, 32, -8.7],
-      ["D4", 32.6, "", ""],
+      ["D4", 32.6, 42, 9.4],
       ["D5", 24.4, "", ""],
       ["D6", 16.3, "", ""],
       ["D7", 8.1, "", ""],
@@ -48,7 +49,7 @@
       ["VIC.26.11.1", 57, 57, 0, 0, 57, "100%"],
       ["VIC.26.11.2", 137, 137, 0, 0, 137, "100%"],
       ["VIC.26.12.1", 98, 96, 0, 6, 102, "104%"],
-      ["VIC.26.12.2", 57, 25, 0, 6, 31, "54%"]
+      ["VIC.26.12.2", 57, 31, 0, 0, 31, "54%"]
     ],
     "CycleTime": [
       ["Sprint", "Cycle Time (dias)"],
@@ -69,7 +70,7 @@
       ["Impedimentos Fora da Sprint", 0],
       ["Bugs", 2],
       ["Em Refinamento", 0],
-      ["Aguardando Homologação", 10],
+      ["Aguardando Homologação", 9],
       ["Aguardando Deploy PRD", 1]
     ],
     "Indicadores de Produto": [
@@ -153,23 +154,25 @@
       [41156, "SEIDOR-4TAX-INBOUND-CLOUD – Execução das etapas da NF-e", "New", 0, "https://dev.azure.com/4TAX-Inbound/4TAX-INBOUND-SAP%20B1%20E%20CLOUD%20-%20PRODUTO/_workitems/edit/41156/?view=edit"]
     ],
     "Itens": [
-      ["ID", "Título", "Tipo", "Estado", "Responsável", "Equipe", "Sprint", "ID Pai", "Estimativa Original (h)", "Trabalho Concluído (h)", "Trabalho Restante (h)", "Atividade", "Data Criação", "Data Início", "Data Conclusão", "Data Entrada na Sprint", "Última Atualização", "Link"],
-      [21120, "Atividades da Plataforma Orbit/Arquitetura", "Product Backlog Item", "Em desenvolvimento", "Jorge Durvalino Jr", "4TAX-INBOUND", "VIC.26.12.2", 21118, "", "", "", "", "2025-02-04 14:32", "2026-12-18 15:06", "", "2026-11-23", "2026-12-18 15:06", ""],
-      [23264, "Front/Back - Buscador por NSU específico", "Product Backlog Item", "Pronta para Sprint", "", "4TAX-INBOUND", "VIC.26.12.2", 19838, "", "", "", "", "2025-03-27 11:27", "2026-12-21 13:37", "", "2026-12-21", "2026-12-21 13:37", ""],
-      [40751, "[Front] Atualizar automaticamente os layouts XML e OCR e seus vínculos", "Task", "Em Andamento", "Gabriel Gomide", "4TAX-INBOUND", "VIC.26.12.2", 42652, 12, 6, 6, "", "2026-10-13 17:03", "2026-12-22 11:35", "", "2026-12-21", "2026-12-22 18:03", ""],
-      [42585, "NT 008 v1.03.01 - DANFSe - NFS-e portal nacional", "Feature", "New", "", "4TAX-INBOUND", "VIC.26.12.2", 42583, "", "", "", "", "2026-12-17 10:22", "", "", "2026-12-17", "2026-12-18 15:13", ""],
-      [42586, "NT 008 v1.03.01 - DANFSe - NFS-e portal nacional", "Demanda", "Aguardando desenvolvimento", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 42585, "", "", "", "", "2026-12-17 10:29", "2026-12-21 13:37", "", "2026-12-21", "2026-12-21 15:15", ""],
-      [42616, "NT 2026.010 v1.10 - DANFE modelo 55 na Reforma Tributária - NF-e", "Feature", "New", "", "4TAX-INBOUND", "VIC.26.12.2", 42583, "", "", "", "", "2026-12-18 08:58", "", "", "2026-12-21", "2026-12-18 15:13", ""],
-      [42617, "NT 2026.010 v1.10 - DANFE modelo 55 na Reforma Tributária - NF-e", "Demanda", "Aguardando desenvolvimento", "", "4TAX-INBOUND", "VIC.26.12.2", 42616, "", "", "", "", "2026-12-18 08:58", "2026-12-21 13:37", "", "2026-12-21", "2026-12-22 09:38", ""],
-      [42621, "[back] corrigir code_city no xml de integração", "Bug", "Disponível em Homologação", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 23264, 3, 3, 0, "", "2026-12-18 10:14", "", "", "2026-12-21", "2026-12-21 14:15", ""],
-      [42631, "[Back] Criar indices na tabela e pedido de compra", "Task", "To Do", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 21120, 2, "", 2, "", "2026-12-18 11:47", "", "", "2026-12-21", "2026-12-18 15:06", ""],
-      [42633, "[Front] Retornar com menu \"Configurações de Administrador\"", "Task", "Disponível em Homologação", "Gabriel Gomide", "4TAX-INBOUND", "VIC.26.12.2", 42652, 6, 6, 0, "", "2026-12-18 12:01", "2026-12-21 10:19", "", "2026-12-21", "2026-12-22 11:35", ""],
-      [42637, "[Back] mail-attachment-service: finalizar troca da lib (PR #494)", "Task", "To Do", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 21120, 4, "", 4, "", "2026-12-18 13:00", "", "", "2026-12-21", "2026-12-18 15:08", ""],
-      [42638, "[Back] inbound-triage-hub-service: trocar @seidor-cloud-produtos/orbit-backend-lib pela @orbitspot/orbit-backend-lib-http-express", "Task", "To Do", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 21120, 4, "", 4, "", "2026-12-18 13:00", "", "", "2026-12-21", "2026-12-18 15:09", ""],
-      [42639, "[Back] ocr-service: trocar @seidor-cloud-produtos/orbit-backend-lib pela @orbitspot/orbit-backend-lib-http-express", "Task", "To Do", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 21120, 6, "", 6, "", "2026-12-18 13:00", "", "", "2026-12-21", "2026-12-18 15:09", ""],
-      [42649, "NT 008 v1.03.01 - DANFSe - NFS-e portal nacional", "Task", "Disponível em Homologação", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 42586, 10, 10, 0, "", "2026-12-18 15:15", "2026-12-21 15:15", "", "2026-12-21", "2026-12-21 20:07", ""],
-      [42650, "NT 2026.010 v1.10 - DANFE modelo 55 na Reforma Tributária - NF-e", "Task", "To Do", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 42617, 10, "", 10, "", "2026-12-18 15:15", "", "", "2026-12-21", "2026-12-22 09:39", ""],
-      [42652, "Melhorias Frontend", "Product Backlog Item", "Em desenvolvimento", "", "4TAX-INBOUND", "VIC.26.12.2", "", "", "", "", "", "2026-12-18 15:26", "2026-12-18 15:26", "", "2026-12-21", "2026-12-21 13:37", ""]
+      ["ID", "Título", "Tipo", "Estado", "Responsável", "Equipe", "Sprint", "ID Pai", "Estimativa Original (h)", "Trabalho Concluído (h)", "Trabalho Restante (h)", "Atividade", "Data Criação", "Data Início", "Data Conclusão", "Data Entrada na Sprint", "Última Atualização", "Link", "Acordo da Sprint", "Data Mudança de Estado", "Prioridade", "Sprints Anteriores", "Motivo do Carry-over"],
+      [21120, "Atividades da Plataforma Orbit/Arquitetura", "Product Backlog Item", "Em desenvolvimento", "Jorge Durvalino Jr", "4TAX-INBOUND", "VIC.26.12.2", 21118, "", "", "", "", "2025-02-04 14:32", "2026-12-18 15:06", "", "2026-11-23", "2026-12-18 15:06", "", "", "2026-12-18 15:06", 999984187, "", ""],
+      [23264, "Front/Back - Buscador por NSU específico", "Product Backlog Item", "Pronta para Sprint", "", "4TAX-INBOUND", "VIC.26.12.2", 19838, "", "", "", "", "2025-03-27 11:27", "2026-12-21 13:37", "", "2026-12-21", "2026-12-21 13:37", "", "", "2026-12-21 13:37", 1999905486, "", ""],
+      [40751, "[Front] Atualizar automaticamente os layouts XML e OCR e seus vínculos", "Task", "Concluído", "Gabriel Gomide", "4TAX-INBOUND", "VIC.26.12.2", 42652, 12, 12, 0, "", "2026-10-13 17:03", "2026-12-22 11:35", "2026-12-23 16:27", "2026-12-21", "2026-12-23 16:27", "", "", "2026-12-23 16:27", "", "", ""],
+      [42585, "NT 008 v1.03.01 - DANFSe - NFS-e portal nacional", "Feature", "New", "", "4TAX-INBOUND", "VIC.26.12.2", 42583, "", "", "", "", "2026-12-17 10:22", "", "", "2026-12-17", "2026-12-18 15:13", "", "", "2026-12-17 10:22", "", "", ""],
+      [42586, "NT 008 v1.03.01 - DANFSe - NFS-e portal nacional", "Demanda", "Concluída", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 42585, "", "", 0, "", "2026-12-17 10:29", "2026-12-21 13:37", "2026-12-23 13:38", "2026-12-21", "2026-12-23 13:38", "", "", "2026-12-23 13:38", "", "", ""],
+      [42616, "NT 2026.010 v1.10 - DANFE modelo 55 na Reforma Tributária - NF-e", "Feature", "New", "", "4TAX-INBOUND", "VIC.26.12.2", 42583, "", "", "", "", "2026-12-18 08:58", "", "", "2026-12-21", "2026-12-18 15:13", "", "", "2026-12-18 08:58", "", "", ""],
+      [42617, "NT 2026.010 v1.10 - DANFE modelo 55 na Reforma Tributária - NF-e", "Demanda", "Concluída", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 42616, "", "", "", "", "2026-12-18 08:58", "2026-12-21 13:37", "2026-12-23 13:49", "2026-12-21", "2026-12-23 13:49", "", "", "2026-12-23 13:49", "", "", ""],
+      [42621, "[back] corrigir code_city no xml de integração", "Bug", "Disponível em Homologação", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 23264, 3, 3, 0, "", "2026-12-18 10:14", "", "", "2026-12-21", "2026-12-21 14:15", "", "", "2026-12-21 14:14", "", "", ""],
+      [42623, "[back] rota de integração de faturas", "Task", "Concluído", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", "", 8, "", 8, "", "2026-12-18 10:15", "", "2026-12-23 13:50", "2026-12-21", "2026-12-23 13:50", "", "", "2026-12-23 13:50", "", "", ""],
+      [42624, "[back] geração de fatura sintetica", "Task", "Concluído", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", "", 8, "", 8, "", "2026-12-18 10:16", "", "2026-12-23 13:50", "2026-12-21", "2026-12-23 13:50", "", "", "2026-12-23 13:50", "", "", ""],
+      [42631, "[Back] Criar indices na tabela e pedido de compra", "Task", "To Do", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 21120, 2, "", 2, "", "2026-12-18 11:47", "", "", "2026-12-21", "2026-12-18 15:06", "", "", "2026-12-18 11:47", "", "", ""],
+      [42633, "[Front] Retornar com menu \"Configurações de Administrador\"", "Task", "Disponível em Homologação", "Gabriel Gomide", "4TAX-INBOUND", "VIC.26.12.2", 42652, 6, 6, 0, "", "2026-12-18 12:01", "2026-12-21 10:19", "", "2026-12-21", "2026-12-22 11:35", "", "", "2026-12-22 11:35", "", "", ""],
+      [42637, "[Back] mail-attachment-service: finalizar troca da lib (PR #494)", "Task", "To Do", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 21120, 4, "", 4, "", "2026-12-18 13:00", "", "", "2026-12-21", "2026-12-18 15:08", "", "", "2026-12-18 13:00", "", "", ""],
+      [42638, "[Back] inbound-triage-hub-service: trocar @seidor-cloud-produtos/orbit-backend-lib pela @orbitspot/orbit-backend-lib-http-express", "Task", "To Do", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 21120, 4, "", 4, "", "2026-12-18 13:00", "", "", "2026-12-21", "2026-12-18 15:09", "", "", "2026-12-18 13:00", "", "", ""],
+      [42639, "[Back] ocr-service: trocar @seidor-cloud-produtos/orbit-backend-lib pela @orbitspot/orbit-backend-lib-http-express", "Task", "To Do", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 21120, 6, "", 6, "", "2026-12-18 13:00", "", "", "2026-12-21", "2026-12-23 14:02", "", "", "2026-12-18 13:00", "", "", ""],
+      [42649, "NT 008 v1.03.01 - DANFSe - NFS-e portal nacional", "Task", "Concluído", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 42586, 10, 10, 0, "", "2026-12-18 15:15", "2026-12-21 15:15", "2026-12-23 13:50", "2026-12-21", "2026-12-23 13:50", "", "", "2026-12-23 13:50", "", "", ""],
+      [42650, "NT 2026.010 v1.10 - DANFE modelo 55 na Reforma Tributária - NF-e", "Task", "Concluído", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 42617, 10, "", 10, "", "2026-12-18 15:15", "", "2026-12-23 13:49", "2026-12-21", "2026-12-23 13:49", "", "", "2026-12-23 13:49", "", "", ""],
+      [42652, "Melhorias Frontend", "Product Backlog Item", "Em desenvolvimento", "", "4TAX-INBOUND", "VIC.26.12.2", "", "", "", "", "", "2026-12-18 15:26", "2026-12-18 15:26", "", "2026-12-21", "2026-12-21 13:37", "", "", "2026-12-21 13:37", 999952565, "", ""]
     ],
     "Dependencias": [
       ["ID A", "Relação", "ID B"]
@@ -187,7 +190,8 @@
       ["2026-12-17", "VIC.26.12.1", 102, 96, 6, 2, 0],
       ["2026-12-21", "VIC.26.12.2", 57, 0, 57, 3, 0],
       ["2026-12-22", "VIC.26.12.2", 57, 25, 32, 3, 0],
-      ["2026-12-23", "VIC.26.12.2", 57, 25, 32, 3, 0]
+      ["2026-12-23", "VIC.26.12.2", 57, 25, 32, 3, 0],
+      ["2026-12-24", "VIC.26.12.2", 73, 31, 42, 3, 0]
     ],
     "Config": [
       ["Parâmetro", "Valor", "Observação"],
