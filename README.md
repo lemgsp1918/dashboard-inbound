@@ -30,7 +30,7 @@ O GitHub Pages leva cerca de um minuto para publicar.
 ## Valores informados por pessoas
 
 Não há regra que os calcule a partir do Azure DevOps. Informe o valor à rotina, que o grava pela chave `manuais`:
-Cycle Time, Lead Time, Indicadores de Produto, progresso das features (a concluída fica com 100), Alertas_Status, Config
+Cycle Time, Lead Time, Features Entregues no Trimestre, Alertas_Status, Config
 (limites e feriados) e Horas Planejadas (sem valor informado, uma sprint nova começa com a soma das estimativas).
 
 ```json
@@ -42,7 +42,6 @@ Cycle Time, Lead Time, Indicadores de Produto, progresso das features (a conclu�
 - Os cartões contam Task, Bug e Bug API. "Disponível em Homologação" conta como em andamento, pois o item ainda está aberto.
 - O escopo (itens e concluídos) conta Product Backlog Item.
 - Capacidade vem do Azure DevOps: horas por dia divididas pela jornada da seção Config.
-- Features em estado "Removed" ficam em `dados.json`, mas não aparecem na tabela.
 - O histórico (Snapshots, Velocity, Cycle Time, Lead Time) vem do `dados.json` anterior. Não apague o arquivo.
 - Dia útil sem execução fica sem ponto no burndown: a medição de um dia passado não é recriada.
 - A medição de 21/12/2026 foi gerada a partir da leitura guardada da rotina diária de sprint.
@@ -50,3 +49,7 @@ Cycle Time, Lead Time, Indicadores de Produto, progresso das features (a conclu�
 - Dias em Config > Feriados não contam como dia útil. O campo `folgas_time` do `entrada.json` acrescenta os days off do time.
 - O repositório é público. O gerador remove e-mails e recusa gravar se sobrar algum; termos a esconder vão em `ocultar`.
 - Para testar no computador: `python -m http.server` e abra `http://localhost:8000`.
+
+## Features (aba Produto)
+
+A atualização de hora em hora lê as Features da área do time e os cards filhos diretos. Completude da Feature = cards encerrados ÷ cards filhos, sem os removidos. Completude total = Features concluídas ÷ total. Não é informada à mão.
