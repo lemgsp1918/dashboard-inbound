@@ -54,14 +54,16 @@
       ["Ago", 70],
       ["Set", 23],
       ["Out", 18],
-      ["Nov", 18]
+      ["Nov", 18],
+      ["Dez", 8]
     ],
     "LeadTime": [
       ["Sprint", "Lead Time (dias)"],
       ["Ago", 79],
       ["Set", 92],
       ["Out", 82],
-      ["Nov", 45]
+      ["Nov", 45],
+      ["Dez", 20]
     ],
     "Outros Indicadores": [
       ["Campo", "Valor"],
