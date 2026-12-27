@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-27T10:09:17-03:00",
+  "atualizado_em": "2026-12-27T10:22:14-03:00",
   "origem": "Azure DevOps (4TAX-Inbound)",
   "nao_atualizados": [],
   "estados_sem_grupo": [],
@@ -75,8 +75,7 @@
       ["Indicador", "Valor Atual", "Meta", "Unidade", "Detalhe"],
       ["Total de Features", 60, "", "", "13 concluídas, 47 em aberto"],
       ["Percentual de Completude de Features", 21.7, 100, "%", "13 de 60 Features concluídas. Cards encerrados: 79 de 169"],
-      ["Features Entregues no Trimestre", 2, 3, "itens", ""],
-      ["Atualizado em", "out. 2026", "", "", ""]
+      ["Features Entregues no Trimestre", 10, 3, "itens", "4º trimestre de 2026 (out. a dez.)"]
     ],
     "Features": [
       ["ID", "Título", "Status", "Progresso", "Link", "Cards Encerrados", "Cards Total"],
