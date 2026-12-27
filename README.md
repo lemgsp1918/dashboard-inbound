@@ -57,3 +57,7 @@ A atualização de hora em hora lê as Features da área do time e os cards filh
 ## Cycle Time e Lead Time
 
 Desde jan/2027, a atualização de hora em hora calcula a média, em dias corridos, dos cards de fluxo (User Story, Product Backlog Item, US Front, Demand) da área do time encerrados no mês. Lead Time: da criação ao encerramento. Cycle Time: da ativação ao encerramento. Mês com menos de 5 cards fica sem valor; dia com mais de 50 encerramentos é arrumação do board e não conta. A página mostra os últimos 12 meses.
+
+## Capacidade
+
+Vem da Capacity da sprint atual no Azure DevOps: horas por dia viram % da jornada da Config, e só contam as ausências futuras. Quem não está na Capacity é tratado como 100% disponível.

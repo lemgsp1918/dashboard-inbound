@@ -98,8 +98,7 @@ def ler_capacidade(caminho, uteis, horas_dia):
         horas = sum(a.get("capacityPerDay") or 0 for a in p.get("activities", []))
         fora = {d for o in p.get("daysOff", []) for d in uteis
                 if o["start"][:10] <= d.isoformat() <= o["end"][:10]}
-        if horas:
-            linhas.append([p["teamMember"]["displayName"], r2(horas / horas_dia * 100), len(fora)])
+        linhas.append([p["teamMember"]["displayName"], r2(horas / horas_dia * 100), len(fora)])  # 0 h fica como 0%
     return sorted(linhas)
 
 
@@ -302,7 +301,7 @@ def gerar(ent, ant, base="."):
     # ---- Capacidade: vem do ADO quando lida
     if ent.get("capacidade"):
         abas["Capacidade"] = [abas["Capacidade"][0]] + ler_capacidade(
-            os.path.join(base, ent["capacidade"]), uteis, float(cfg["Horas por dia por pessoa"]))
+            os.path.join(base, ent["capacidade"]), [d for d in uteis if d > hoje], float(cfg["Horas por dia por pessoa"]))
 
     # ---- Features: título e status vêm do ADO; o progresso é mantido, e a concluída fica com 100
     feats = ler_lotes(base, ent.get("features", []))
