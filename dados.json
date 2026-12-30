@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T13:55:06-03:00",
+  "atualizado_em": "2026-12-30T14:55:06-03:00",
   "origem": "Azure DevOps (4TAX-Inbound)",
   "nao_atualizados": [],
   "estados_sem_grupo": [],
@@ -19,14 +19,14 @@
       ["A Fazer (qtd.)", 1, "Itens no status To Do"],
       ["Em Andamento (qtd.)", 6, "Itens em progresso"],
       ["Concluído (qtd.)", 5, "Itens finalizados na sprint"],
-      ["Horas Trabalhadas", 61, "Horas apontadas até o momento"],
+      ["Horas Trabalhadas", 61.48, "Horas apontadas até o momento"],
       ["Horas Planejadas", 57, "Capacidade planejada da sprint"],
       ["% Tempo Decorrido", "100,0%", "Calculado automaticamente"],
       ["Total de Itens", 12, "Soma automática"],
       ["% A Fazer", "8,3%", "Calculado automaticamente"],
       ["% Em Andamento", "50,0%", "Calculado automaticamente"],
       ["% Concluído", "41,7%", "Calculado automaticamente"],
-      ["% Horas Utilizadas", "107,0%", "Calculado automaticamente"]
+      ["% Horas Utilizadas", "107,9%", "Calculado automaticamente"]
     ],
     "Impedimentos": [
       ["Nome do Impedimento", "Item / Contexto Relacionado", "Dias Bloqueado"]
@@ -38,7 +38,7 @@
       ["D3", 34.2, 32, -2.2],
       ["D4", 22.8, 6, -16.8],
       ["D5", 11.4, 6, -5.4],
-      ["D6", 0.0, 6, 6]
+      ["D6", 0.0, 5.52, 5.52]
     ],
     "Velocity": [
       ["Sprint", "Planejado", "Concluído", "Concluído c/ Atraso", "Incompleto", "Total Entregue", "% Entrega"],
@@ -47,7 +47,7 @@
       ["VIC.26.11.1", 57, 57, 0, 0, 57, "100%"],
       ["VIC.26.11.2", 137, 137, 0, 0, 137, "100%"],
       ["VIC.26.12.1", 98, 96, 0, 6, 102, "104%"],
-      ["VIC.26.12.2", 57, 61, 0, 4, 65, "114%"]
+      ["VIC.26.12.2", 57, 61.48, 0, 3.52, 65, "114%"]
     ],
     "CycleTime": [
       ["Sprint", "Cycle Time (dias)"],
@@ -162,7 +162,7 @@
       [42649, "NT 008 v1.03.01 - DANFSe - NFS-e portal nacional", "Task", "Concluído", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 42586, 10.0, 10.0, 0.0, "", "2026-12-18 15:15", "2026-12-21 15:15", "2026-12-23 13:50", "2026-12-21", "2026-12-23 13:50", "", "", "2026-12-23 13:50", "", "", ""],
       [42650, "NT 2026.010 v1.10 - DANFE modelo 55 na Reforma Tributária - NF-e", "Task", "Concluído", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 42617, 10.0, 10.0, 0.0, "", "2026-12-18 15:15", "", "2026-12-23 13:49", "2026-12-21", "2026-12-28 11:11", "", "", "2026-12-23 13:49", "", "", ""],
       [42652, "Melhorias Frontend", "Product Backlog Item", "Aguardando Validação HOM", "", "4TAX-INBOUND", "VIC.26.12.2", "", "", "", "", "", "2026-12-18 15:26", "2026-12-18 15:26", "", "2026-12-21", "2026-12-28 11:12", "", "", "2026-12-28 11:12", 999952565.0, "", ""],
-      [42926, "[Back] midas-integration-service: trocar @seidor-cloud-produtos/orbit-backend-lib pela @orbitspot/orbit-backend-lib-http-express", "Task", "Em Andamento", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 21120, 4.0, "", 4.0, "", "2026-12-29 15:52", "2026-12-29 15:53", "", "2026-12-29", "2026-12-29 15:53", "", "", "2026-12-29 15:53", "", "", ""]
+      [42926, "[Back] midas-integration-service: trocar @seidor-cloud-produtos/orbit-backend-lib pela @orbitspot/orbit-backend-lib-http-express", "Task", "Em Andamento", "Renato Assis", "4TAX-INBOUND", "VIC.26.12.2", 21120, 4.0, 0.48, 3.52, "", "2026-12-29 15:52", "2026-12-29 15:53", "", "2026-12-29", "2026-12-30 14:20", "", "", "2026-12-29 15:53", "", "", ""]
     ],
     "Dependencias": [
       ["ID A", "Relação", "ID B"]
@@ -184,7 +184,7 @@
       ["2026-12-24", "VIC.26.12.2", 73, 31, 42, 3, 0],
       ["2026-12-28", "VIC.26.12.2", 73, 61, 6, 3, 0],
       ["2026-12-29", "VIC.26.12.2", 77, 61, 6, 3, 0],
-      ["2026-12-30", "VIC.26.12.2", 77, 61, 6, 3, 0]
+      ["2026-12-30", "VIC.26.12.2", 77, 61.48, 5.52, 3, 0]
     ],
     "Config": [
       ["Parâmetro", "Valor", "Observação"],
