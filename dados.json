@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T16:55:08-03:00",
+  "atualizado_em": "2026-12-30T17:03:46-03:00",
   "origem": "Azure DevOps (4TAX-Inbound)",
   "nao_atualizados": [],
   "estados_sem_grupo": [],
@@ -228,6 +228,15 @@
     "Alertas_Status": [
       ["Chave", "Status", "Observação", "Responsável", "Data"],
       ["R4|(sem responsável)", "aberto", "", "", "2026-10-23"]
+    ],
+    "Fluxo": [
+      ["ID", "Última Movimentação", "Tipo da Movimentação", "Impedido Desde", "Impedimento Retirado Em", "Motivo", "Comentário no Impedimento", "Cita Pessoa", "Cita Data", "Triagem LT Em", "Escalado Head Em", "Revisor", "Leitura"],
+      [42621, "2026-12-21 14:15", "Mudança de horas", "", "", "", "Não", "Não", "Não", "", "", "", "OK"],
+      [42633, "2026-12-22 11:35", "Mudança de estado", "", "", "", "Não", "Não", "Não", "", "", "", "OK"],
+      [42637, "2026-12-28 14:53", "Mudança de horas", "", "", "", "Não", "Não", "Não", "", "", "", "OK"],
+      [42638, "2026-12-29 15:47", "Mudança de horas", "", "", "", "Não", "Não", "Não", "", "", "", "OK"],
+      [42639, "2026-12-30 15:29", "Mudança de horas", "", "", "", "Não", "Não", "Não", "", "", "", "OK"],
+      [42926, "2026-12-30 14:20", "Mudança de horas", "", "", "", "Não", "Não", "Não", "", "", "", "OK"]
     ]
   }
 }
