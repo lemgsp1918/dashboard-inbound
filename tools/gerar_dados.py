@@ -318,7 +318,7 @@ def gerar(ent, ant, base="."):
         "versao": 1, "atualizado_em": agora.isoformat(timespec="seconds"), "origem": "Azure DevOps (4TAX-Inbound)",
         "nao_atualizados": sorted(set(OUTROS) - set(ent.get("indicadores", {}))) + ([] if feats else ["Features"])
         + ([] if ent.get("capacidade") else ["Capacidade"]),
-        "estados_sem_grupo": sem_grupo, "impedidos_desde": desde, "folgas_time": sorted(folgas), "abas": {a: abas[a] for a in ABAS}}
+        "estados_sem_grupo": sem_grupo, "impedidos_desde": desde, "folgas_time": sorted(folgas), "abas": {a: abas[a] for a in ABAS + [x for x in ("Fluxo",) if x in abas]}}
     validar(novo_json, ant, ids)
     return novo_json
 
