@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T18:55:08-03:00",
+  "atualizado_em": "2026-12-30T08:55:08-03:00",
   "origem": "Azure DevOps (4TAX-Inbound)",
   "nao_atualizados": [],
   "estados_sem_grupo": [],
@@ -13,7 +13,7 @@
       ["Link Azure DevOps", "https://dev.azure.com/4TAX-Inbound/4TAX-INBOUND-SAP%20B1%20E%20CLOUD%20-%20PRODUTO/_sprints/taskboard/4TAX-INBOUND-SAP%20B1%20E%20CLOUD%20-%20PRODUTO%20Team/4TAX-INBOUND-SAP%20B1%20E%20CLOUD%20-%20PRODUTO/VIC.26.12.2", "URL do board da sprint"],
       ["Data Início", "2026-12-21", "AAAA-MM-DD"],
       ["Data Fim", "2026-12-31", "AAAA-MM-DD"],
-      ["Dia Atual", 5, "Dia corrido dentro da sprint"],
+      ["Dia Atual", 6, "Dia corrido dentro da sprint"],
       ["Total de Dias", 6, "Duração total da sprint em dias úteis/corridos"],
       ["Impedimentos (qtd.)", 0, "Total de impedimentos ativos"],
       ["A Fazer (qtd.)", 1, "Itens no status To Do"],
@@ -21,7 +21,7 @@
       ["Concluído (qtd.)", 5, "Itens finalizados na sprint"],
       ["Horas Trabalhadas", 61, "Horas apontadas até o momento"],
       ["Horas Planejadas", 57, "Capacidade planejada da sprint"],
-      ["% Tempo Decorrido", "83,3%", "Calculado automaticamente"],
+      ["% Tempo Decorrido", "100,0%", "Calculado automaticamente"],
       ["Total de Itens", 12, "Soma automática"],
       ["% A Fazer", "8,3%", "Calculado automaticamente"],
       ["% Em Andamento", "50,0%", "Calculado automaticamente"],
@@ -38,7 +38,7 @@
       ["D3", 34.2, 32, -2.2],
       ["D4", 22.8, 6, -16.8],
       ["D5", 11.4, 6, -5.4],
-      ["D6", 0.0, "", ""]
+      ["D6", 0.0, 6, 6]
     ],
     "Velocity": [
       ["Sprint", "Planejado", "Concluído", "Concluído c/ Atraso", "Incompleto", "Total Entregue", "% Entrega"],
@@ -183,7 +183,8 @@
       ["2026-12-23", "VIC.26.12.2", 57, 25, 32, 3, 0],
       ["2026-12-24", "VIC.26.12.2", 73, 31, 42, 3, 0],
       ["2026-12-28", "VIC.26.12.2", 73, 61, 6, 3, 0],
-      ["2026-12-29", "VIC.26.12.2", 77, 61, 6, 3, 0]
+      ["2026-12-29", "VIC.26.12.2", 77, 61, 6, 3, 0],
+      ["2026-12-30", "VIC.26.12.2", 77, 61, 6, 3, 0]
     ],
     "Config": [
       ["Parâmetro", "Valor", "Observação"],
@@ -220,7 +221,7 @@
     ],
     "Capacidade": [
       ["Pessoa", "Dedicação (%)", "Dias de Ausência"],
-      ["Gabriel Gomide", 100, 1],
+      ["Gabriel Gomide", 100, 0],
       ["Jorge Durvalino Jr", 0, 0],
       ["Renato Assis", 100, 0]
     ],
